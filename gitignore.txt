@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.log
+log.txt
+hand_synth_원본.py
+*.hwp
+*.hwpx
